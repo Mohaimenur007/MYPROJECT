@@ -125,6 +125,12 @@ After signing in, FoodShare asks for a 6-digit verification code. In the prototy
 - Support charities with a simple, reliable way to request food
 - Show how security can be designed into a web application from the start
 
+---
+
+## License
+
+**All rights reserved.** © 2026 Mohaimenur Rahman Mahin. You are welcome to view this repository, but you need my written permission to copy, download for reuse, modify or share any part of it. To ask, email [mohaimenurrahmanmahin6883@gmail.com](mailto:mohaimenurrahmanmahin6883@gmail.com). See [LICENSE](LICENSE) for the full terms.
+
 <div align="center">
 <br>
 <sub>FoodShare · team project · Bangladesh</sub>
