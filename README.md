@@ -29,6 +29,14 @@ This repository holds the **front-end prototype**: the complete interface in a s
 
 FoodShare is a team project.
 
+
+## How it works
+
+<p align="center">
+  <img src="screenshots/how-it-works.gif" width="100%" alt="Animated 3D walkthrough: a restaurant lists surplus food on FoodShare, a charity requests it, the donor accepts, the charity van collects the food and delivers meals, and the admin sees every step in the audit log.">
+  <br><sub>A restaurant lists food → a charity requests it → the donor accepts → the charity collects it → admins follow it in the audit log.</sub>
+</p>
+
 ---
 
 ## Features
